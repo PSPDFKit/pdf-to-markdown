@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Raised the minimum macOS version from 13 to 14 for the Apple Silicon binary starting with Nutrient CLI 1.4.4.
+
 ## 0.6.0 — 2026-09-04
 
 - Revised the license for unlimited free Standard conversion and `query`, permitted noncompetitive SaaS integrations, and separately licensed OEM distribution.
