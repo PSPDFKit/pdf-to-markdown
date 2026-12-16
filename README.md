@@ -81,7 +81,7 @@ Or run it without a global install:
 npx @pspdfkit/pdf-to-markdown --help
 ```
 
-The package supports Node `18+` on macOS 13 or newer with Apple Silicon, Linux x86_64, Linux arm64, and Windows (x64 and arm64). On Windows the commands run under Git Bash, which ships with [Git for Windows](https://git-scm.com/download/win) and is what agent tools like Claude Code already use for their shell.
+The package supports Node `18+` on macOS 14 or newer with Apple Silicon, Linux x86_64, Linux arm64, and Windows (x64 and arm64). On Windows the commands run under Git Bash, which ships with [Git for Windows](https://git-scm.com/download/win) and is what agent tools like Claude Code already use for their shell.
 
 On Linux, use a distribution with glibc 2.38 or newer. The CLI also needs libcurl 4, ICU, and OpenSSL 3. For a minimal Ubuntu 24.04 image, install them with `apt-get install libcurl4t64 libicu74 ca-certificates`.
 
@@ -211,11 +211,13 @@ Downloading an update does not by itself establish acceptance of changed license
 
 ## Platform Support
 
-- macOS 13 or newer on Apple Silicon (`Darwin/arm64`)
+- macOS 14 or newer on Apple Silicon (`Darwin/arm64`)
 - Linux x86_64 (glibc 2.38 or newer)
 - Linux arm64 (glibc 2.38 or newer)
 - Windows x64
 - Windows arm64
+
+Starting with Nutrient CLI 1.4.4, the Mac binary requires macOS 14. If you use macOS 13, upgrade macOS before the wrapper automatically updates the CLI.
 
 macOS Intel and Rosetta shells are unsupported; npm may allow installation, but the commands refuse to run.
 
